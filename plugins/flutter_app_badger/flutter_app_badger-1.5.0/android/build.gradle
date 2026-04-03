@@ -1,0 +1,45 @@
+
+group 'fr.g123k.flutterappbadge.flutterappbadger'
+version '1.0-SNAPSHOT'
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+
+    dependencies {
+        // Không quan trọng vì project Flutter sẽ override bằng AGP version mới
+        classpath 'com.android.tools.build:gradle:4.1.0'
+    }
+}
+
+rootProject.allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+apply plugin: 'com.android.library'
+
+android {
+    namespace "fr.g123k.flutterappbadge.flutterappbadger"
+
+    compileSdkVersion 34   // nâng lên 34 để build với Flutter mới
+
+    defaultConfig {
+        minSdkVersion 16
+        targetSdkVersion 34
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    lintOptions {
+        disable 'InvalidPackage'
+    }
+}
+
+dependencies {
+    //noinspection GradleDependency
+    implementation "me.leolin:ShortcutBadger:1.1.22@aar"
+}

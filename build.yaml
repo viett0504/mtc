@@ -1,0 +1,7 @@
+targets:
+  $default:
+    sources:
+      - lib/**
+      - lib_my_thinh_cuong/**
+      - pubspec.yaml
+      - $package$

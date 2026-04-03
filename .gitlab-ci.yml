@@ -1,0 +1,42 @@
+image: cirrusci/flutter:3.24.0 # Docker image có sẵn Flutter + Android SDK
+
+stages:
+  - build
+  - test
+
+# Cache để giảm thời gian build
+cache:
+  key: ${CI_COMMIT_REF_SLUG}
+  paths:
+    - .pub-cache/
+    - build/
+
+before_script:
+  - flutter --version
+  - flutter pub get
+
+# Chạy test (tùy chọn)
+flutter_test:
+  stage: test
+  script:
+    - flutter test
+
+# Build APK release
+build_apk:
+  stage: build
+  script:
+    - flutter build apk --release
+  artifacts:
+    paths:
+      - build/app/outputs/flutter-apk/app-release.apk
+    expire_in: 1 week
+
+# Nếu muốn build AAB (upload Google Play)
+build_aab:
+  stage: build
+  script:
+    - flutter build appbundle --release
+  artifacts:
+    paths:
+      - build/app/outputs/bundle/release/app-release.aab
+    expire_in: 1 week

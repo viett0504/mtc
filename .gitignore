@@ -1,0 +1,99 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/generated_plugin_registrant.dart
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android related
+**/android/.gradle
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+*.jks
+*.keystore
+
+# CMake / NDK
+/android/app/.cxx/
+/android/.externalNativeBuild/
+
+# iOS/XCode related
+**/ios/**/xcuserdata
+**/ios/**/DerivedData/
+**/ios/**/Pods/
+**/ios/.generated/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Runner/GeneratedPluginRegistrant.*
+# Flutter iOS generated files
+ios/.symlinks/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+# Coverage
+coverage/
+
+
+
+# FVM Version Cache
+.fvm/
+
+# Environment variables
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+.env.staging
+*.env
+
+# Firebase
+firebase.json
+.firebaserc
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+database-debug.log
+pubsub-debug.log
+**/google-services.json
+**/GoogleService-Info.plist
+firebase_options.dart
+lib/firebase_options.dart
+
+# Generated files
+**/generated_plugin_registrant.dart
+lib/common/generated/
+*.g.dart
+*.freezed.dart
+
+# macOS
+**/macos/Flutter/ephemeral/

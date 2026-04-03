@@ -1,0 +1,16 @@
+appId: com.thinhcuong.base_getx
+---
+- launchApp
+- assertVisible: "Login"
+
+- tapOn:
+    text: "Username"
+- inputText: "admin"
+
+- tapOn:
+    text: "Password"
+- inputText: "123456"
+
+- tapOn: "Login"
+
+- assertVisible: "Home"

@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "My Thinh Cuong (New UI)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib_my_thinh_cuong/main.dart"
+        },
+        {
+            "name": "Old Production (lib/main.dart)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart"
+        }
+    ]
+}
